@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bombilla minimalista centrada en zona segura (32..76) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M48,64 C48,61.4 46.8,59.8 45.52,58.48 A12,12 0 1,1 62.48,58.48 C61.2,59.8 60,61.4 60,64 Z"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M49,69 L59,69 M51,74 L57,74"
+        android:strokeWidth="3.2"
+        android:strokeColor="#4ADE80"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

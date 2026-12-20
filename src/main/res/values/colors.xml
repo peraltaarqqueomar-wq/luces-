@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Superficies y bordes (Tema Claro Formal) -->
+    <color name="bg_app">#F8F9FA</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="border_subtle">#E5E7EB</color>
+    <color name="border_active_green">#BBF7D0</color>
+    <color name="divider_subtle">#ECEEF1</color>
+
+    <!-- Tipografía -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_active_green">#15803D</color>
+
+    <!-- Estados ON / Conectado (Verde suave) -->
+    <color name="green_soft_bg">#DCFCE7</color>
+    <color name="green_soft_border">#BBF7D0</color>
+    <color name="green_text">#15803D</color>
+    <color name="green_dot">#16A34A</color>
+
+    <!-- Estado Buscando (Ámbar suave) -->
+    <color name="amber_soft_bg">#FEF3C7</color>
+    <color name="amber_soft_border">#FDE68A</color>
+    <color name="amber_text">#B45309</color>
+    <color name="amber_dot">#D97706</color>
+
+    <!-- Estado Desconectado (Rojo/Gris suave) -->
+    <color name="red_soft_bg">#FEF2F2</color>
+    <color name="red_soft_border">#FECACA</color>
+    <color name="red_text">#B91C1C</color>
+    <color name="red_dot">#DC2626</color>
+
+    <!-- Estado OFF (Gris suave) -->
+    <color name="gray_soft_bg">#F3F4F6</color>
+    <color name="gray_soft_border">#E5E7EB</color>
+    <color name="gray_icon">#4B5563</color>
+    <color name="gray_text">#6B7280</color>
+
+    <!-- Aviso breve -->
+    <color name="notice_bg">#FFFBEB</color>
+    <color name="notice_border">#FDE68A</color>
+    <color name="notice_text">#92400E</color>
+
+    <!-- Ícono de aplicación -->
+    <color name="launcher_bg">#111827</color>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Ícono minimalista de apagado tachado -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M3.5,3.5 L20.5,20.5 M12,3.5 L12,8.5 M17.3,7.2 A7.5,7.5 0 0,1 18.9,15.4 M5.6,8.6 A7.5,7.5 0 0,0 15.9,18.9"
+        android:strokeWidth="1.85"
+        android:strokeColor="#111827"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

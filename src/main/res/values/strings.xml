@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Luces-Cuy</string>
+    <string name="header_title">Luces-Cuy</string>
+    <string name="header_subtitle">Control de iluminación · 3 canales</string>
+
+    <!-- Estados BLE -->
+    <string name="ble_connected">BLE conectado</string>
+    <string name="ble_scanning">Buscando...</string>
+    <string name="ble_disconnected">Desconectado</string>
+
+    <!-- Canales de iluminación -->
+    <string name="light_kitchen">Cocina</string>
+    <string name="light_living">Sala</string>
+    <string name="light_three">Luz 3</string>
+
+    <!-- Estados de canal -->
+    <string name="state_on_subtitle">Encendida</string>
+    <string name="state_off_subtitle">Apagada</string>
+    <string name="pill_on">ON</string>
+    <string name="pill_off">OFF</string>
+
+    <!-- Acciones globales -->
+    <string name="action_all_on">Encender todo</string>
+    <string name="action_all_off">Apagar todo</string>
+
+    <!-- Avisos breves -->
+    <string name="notice_bt_disabled">El Bluetooth está apagado. Toca aquí para activarlo.</string>
+    <string name="notice_permissions_missing">Faltan permisos Bluetooth. Toca aquí para concederlos.</string>
+    <string name="notice_bt_unsupported">Este dispositivo no soporta Bluetooth Low Energy.</string>
+    <string name="notice_location_disabled">Activa la ubicación del teléfono para buscar BLE.</string>
+    <string name="notice_not_connected">Sin conexión BLE. Toca el estado superior para reconectar.</string>
+</resources>

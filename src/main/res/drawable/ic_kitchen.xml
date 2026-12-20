@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Olla de cocina minimalista con tapa, asas y vapor sutil -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M5,11 L19,11 L19,17 C19,18.66 17.66,20 16,20 L8,20 C6.34,20 5,18.66 5,17 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#111827"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M3.5,11 L20.5,11 M9.5,11 C9.5,9.62 10.62,8.5 12,8.5 C13.38,8.5 14.5,9.62 14.5,11 M3,14 L5,14 M19,14 L21,14 M9,5.5 L9,4 M12,5 L12,3.5 M15,5.5 L15,4"
+        android:strokeWidth="1.8"
+        android:strokeColor="#111827"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
